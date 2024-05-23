@@ -17,7 +17,36 @@ An id are the column identifiers and often consists of a `table_id` and a `colum
 The `table_id` is generally the base name of the csv/tsv file that is associated with the `column_id`, which is an exact match for the names of the columns in the associated tables.
 All `column_id` must be associated with a `table_id` but information may be associated with a `table_id` and not a specific column.
 
-**TODO:** described of_variable, is_type, and with_entry. Give examples of one-to-many and many-to-one column-variable matches. Describe control vocabulary annotations. Self define the annotation table.
+Entries in the `of_variable` column describe the variables that is associated with the `id`.
+These are generally observable properties like bulk density, organic carbon, ecotype, or soil color.
+Often these represent how the researcher sees their data, for example do they distinguish between organic carbon fraction and carbon fraction.
+In creating these annotations you should strive to reflect the original purpose or intent of the data providers as much as possible.
+In context to the highly data set dependent `of_variable` entries, `is_type` should have a more restricted set of entries. 
+
+The `is_type` entry commonly falls into one of the following {`value`, `definition`, `unit`, `method`, `control_vocabulary`}.
+This describes the kind of information associated with `of_variable` that is found in the `with_entry`.
+Note that we have chosen not to distinguish between numerical or text values, and instead just use the term 'value' for simplicity.
+Currently `control_vocabularies` are key-definition pairs where `|` separate the key and definition and `;` separate the different keys.
+
+The `with_entry` column is either the entry associated with the variable and type described above or a special notation that indicates you should refer to the data set being described.
+We currently use `--` for data set reference.
+
+### Annotation of an annotation table
+
+To give an example, let's consider the annotation table itself as described above.
+
+`column_id` | `of_variable` | `is_type` | `with_entry` | 
+---|---|---|---|
+column_id | column_header | identifier | -- |
+column_id | column_header | description | The column name or header or identifier that links to the table being annotated.|
+of_variable | variable | value | -- |
+of_variable | variable | description | The property or variable that the information in this column is associated with.|
+is_type | type | value | -- |
+is_type | type | description | The dimension or type of information associated with a specific variable and column |
+is_type | type | control_vocabulary | 'value\|the observation or measurement; definition\|a human readable definition of the variable; unit\|unit of measure for the observation; control_vocabulary\|paired term definitions used to describe the variable' |
+with_entry | entry | value | -- |
+with_entry | entry | description | the entry associated with the id-variable-type tuple or a '--' to denote reference to the data table being annotated|
+
 
 ## Read the documentation
 
