@@ -60,3 +60,9 @@ In all cases, running checks on your data annotation structure (described below)
 Generally you are looking to identify human readable descriptions of what the columns names refer to, associated units or methods, location, collection time information, and control vocabulary.
 
 ## Checking the annotations
+
+As a final step annotations should be checked for completeness.
+Column and table id should be cross referenced with the data set itself to ensure that all columns are described as desired (for large data sets, a partial annotation of only desired may be appropriate).
+Variables and types should be checked for spelling errors (for example the `unique` function in R can be used to check for spelling variations).
+
+Finally reviewing the annotations table with an expert in the data set or second reviewer is recommended at this stage.
