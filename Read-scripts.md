@@ -18,6 +18,8 @@ Data should be sourced from a publicly available archive with permanent URLs.
 In the download phase the data is downloaded from the archive (generally using the `download.url` function in R) to a local folder identified by the user.
 All associated tables and documentation in that data package should be downloaded if possible (and reasons for deviations from this noted in the comments).
 For some particularly large files it is advisable to put a message before the download asking the user to manually download the data to the desired folder but generally a download command should still be included for clarity.
+Some files may be hidden behind splash pages (ie pop-ups that ask you to affirm specific use-age or log on for access) and are not accessible via a public download URL.
+In the case where public download URLs are not present, if the expected files are not found locally then throw an error using `stop` and instruct the user how to download the data manually.
 
 # Loading the data
 
@@ -29,15 +31,28 @@ This collection of data frames is sometimes referred to as Level 0 data (followi
 
 # Shoestring the data
 
-Finally the data tables need to be joined into a single table and the pivoted to create an id-variable-type-entry tuple.
-To do this, first identify the shared columns and any foreign keys connecting the individual tables.
-Then use the appropriate `dplyr::*_join` function to cross reference these columns and merge the tables together.
-Next take the annotations table and filter it for the rows that pertain to the column entry data (see [Annotations](https://github.com/ktoddbrown/SoilDRaH/wiki/Annotations)) and remove the `with_entry` column from the annotations to leave the `table_id`, `column_id`, `of_variable`, and `is_type`.
-Add a row_number to the large table or otherwise keep track of the row id, and then `tidyr::pivot_longer` all columns except the row_number into a `column_id` and `with_entry` pairing.
-You should now have three columns that make up this new shoestring or long data table: `row_number`, `column_id`, and `with_entry`.
-Merge this with your annotations to populate the `of_variable` and `is_type` for your long data table.
+Finally the data tables need to be pivoted to create id-variable-type-entry tables then joined with other tables.
+This can be done in a few ways and we will walk through one in detail below:
 
-Often `table_id` can be dropped but you may need find a solution if distinct variables are coded to the same column name across different tables.
+1) Join the data tables on their common columns and foreign keys using a `dplyr::full_join`.
+The exact column matches and order of the joins matter and will vary for each data package, but your goal here is to create a single wide data table with datum grouped by row (ie one row corresponds to a single layer that has the associated geospatial information repeated for each layer in the site).
+  - If there is a column that has the same name and different information across two tables, you will need to change the name of those columns (suggestion is to pre-append the table name to the column name).
+You will need to mirror this in the annotations table in the codebase.
+2) Identify the identifying columns for the table.
+This is often a (`site_id`, `layer_id`) set that uniquely identify individual rows but could be other identifying columns.
+  - If a column is both an identifier and information holding (ie place name or depth interval) you will need to duplicate the column, creating one column for identification and a second column for the information.
+  - If there is no unique identifier it maybe neccessary to add one at this point.
+3) Shoestring or `dplyr::pivot_longer` the columns of each data table that are not identifying columns.
+This should result in a table with the (identifying columns, column name, column entry).
+3) Join the data annotations with the primary data to get the `of_variable` and `is_type` notations. (see [Annotations](https://github.com/ktoddbrown/SoilDRaH/wiki/Annotations) for how to structure this table.)
+  1) Filter the annotations on the primary data reference rows (eg `dplyr::filter(.data = dataAnnotation, with_entry == '--')`).
+  2) Select the column name, variable and is_type (eg `dplyr::select(.data = shortAnnotation, column_id, of_variable, is_type)`)
+  3) Join the resulting table with the primary data that you just shoe-stringed above on the column_id.
+4) Rename the 'column entry' `with_entry` to match the structure of the annotations table.
+
+The final result should be a single primary data table that looks similar to the data annotations structure with the headers (`column_id`, `of_variable`, `is_type`, `with_entry`).
+
+
 
 # FAQ
 
@@ -50,4 +65,11 @@ Generally this includes the tables and their associated columns as well as any a
 
 Generally we strive to work only with data sets that are publicly available on an archive.
 Data on public archives is stable and not going to change.
-This stability means that work invested into annotations and working with the data tables will not need to be repeated as the orginal data model evolves.
+This stability means that work invested into annotations and working with the data tables will not need to be repeated as the original data model evolves.
+If the data provider (or someone else) wants to work with non-archive data, we recommend forking this repository and developing the scripts in the forked repository.
+
+## But what about the units?
+
+Units for some measurements are tied to the use of the data.
+At the read script state we are looking to preserve the original data model.
+Unit conversions are part of the integration step since this may chance for each data collection purpose.
