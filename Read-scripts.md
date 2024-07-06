@@ -36,18 +36,18 @@ This can be done in a few ways and we will walk through one in detail below:
 
 1) Join the data tables on their common columns and foreign keys using a `dplyr::full_join`.
 The exact column matches and order of the joins matter and will vary for each data package, but your goal here is to create a single wide data table with datum grouped by row (ie one row corresponds to a single layer that has the associated geospatial information repeated for each layer in the site).
-  - If there is a column that has the same name and different information across two tables, you will need to change the name of those columns (suggestion is to pre-append the table name to the column name).
+    - If there is a column that has the same name and different information across two tables, you will need to change the name of those columns (suggestion is to pre-append the table name to the column name).
 You will need to mirror this in the annotations table in the codebase.
 2) Identify the identifying columns for the table.
 This is often a (`site_id`, `layer_id`) set that uniquely identify individual rows but could be other identifying columns.
-  - If a column is both an identifier and information holding (ie place name or depth interval) you will need to duplicate the column, creating one column for identification and a second column for the information.
-  - If there is no unique identifier it maybe neccessary to add one at this point.
+    - If a column is both an identifier and information holding (ie place name or depth interval) you will need to duplicate the column, creating one column for identification and a second column for the information.
+    - If there is no unique identifier it maybe neccessary to add one at this point.
 3) Shoestring or `dplyr::pivot_longer` the columns of each data table that are not identifying columns.
 This should result in a table with the (identifying columns, column name, column entry).
 3) Join the data annotations with the primary data to get the `of_variable` and `is_type` notations. (see [Annotations](https://github.com/ktoddbrown/SoilDRaH/wiki/Annotations) for how to structure this table.)
-  1) Filter the annotations on the primary data reference rows (eg `dplyr::filter(.data = dataAnnotation, with_entry == '--')`).
-  2) Select the column name, variable and is_type (eg `dplyr::select(.data = shortAnnotation, column_id, of_variable, is_type)`)
-  3) Join the resulting table with the primary data that you just shoe-stringed above on the column_id.
+    1) Filter the annotations on the primary data reference rows (eg `dplyr::filter(.data = dataAnnotation, with_entry == '--')`).
+    2) Select the column name, variable and is_type (eg `dplyr::select(.data = shortAnnotation, column_id, of_variable, is_type)`)
+    3) Join the resulting table with the primary data that you just shoe-stringed above on the column_id.
 4) Rename the 'column entry' `with_entry` to match the structure of the annotations table.
 
 The final result should be a single primary data table that looks similar to the data annotations structure with the headers (`column_id`, `of_variable`, `is_type`, `with_entry`).
