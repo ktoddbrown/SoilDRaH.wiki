@@ -6,13 +6,15 @@ Variables of interest for this collection include:
 
 * **Location**: latitude/longitude, associated datum, geospatial method, precision
 * **Duration**: start and end time of exposure to the day resolution if possible, month is acceptable
-* **Mass loss**: Mass loss of litter sample over duration
+* **Mass loss**: Mass loss or decay rate or mass remaining of litter sample over duration
 * **Solar exposure**: Degree of shading of litter bags relative to full sun
 
 We anticipate the following information to also be relevant for reanalysis.
 
 * Litter species
+* Microsite data including vegetation coverage
 * Litter chemical composition including lignin content and C:N ration
+* Extracellular enzyme and microbial 'omics
 * Microclimate relative humidity
-* Litter bag materials and method
-* Treatments including rain out shelters or canopy shading
+* Litter bag materials and method including litter bag area and mesh size
+* Treatments including rain out shelters or canopy shading or filters
