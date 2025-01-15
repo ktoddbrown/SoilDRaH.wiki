@@ -13,6 +13,13 @@ The purpose of this wiki is to provide reference and training material to suppor
 
 This repository is preceded by two repository (SOCDRaH, and SOCDRaH2) and the result of prior work of the International Soil Carbon Network.
 
+## 2024
+
+Over the last year we moved to a new repository [https://github.com/ktoddbrown/SoilDRaH](https://github.com/ktoddbrown/SoilDRaH) with an expanded mandate for harmonizing data beyond soil organic carbon quantifications to all soils data (hence the name change!).
+We spent quite a bit of time building out the wiki [https://github.com/ktoddbrown/SoilDRaH/wiki](https://github.com/ktoddbrown/SoilDRaH/wiki) and are particularly proud of our new workflow [https://github.com/ktoddbrown/SoilDRaH/wiki/Workflow-for-new-data-addition](https://github.com/ktoddbrown/SoilDRaH/wiki/Workflow-for-new-data-addition)! 
+The ISCN3 and FIA FS database scripts are live on the main branch with NCSS, CPEAT, and ISRaD very close to being done. We hope that we will be able to release ISCN4 in this upcoming year! We are continuing to document and evolve our workflow, with these two discussions ([https://github.com/ktoddbrown/SoilDRaH/discussions/61](https://github.com/ktoddbrown/SoilDRaH/discussions/61) meta data structures for the project or data annotations and  [https://github.com/ktoddbrown/SoilDRaH/discussions/60](https://github.com/ktoddbrown/SoilDRaH/discussions/60) datum association/identification structures) being particularly relevant.
+Finally we are moving all our meeting documentation also over to git hub (see our last call of 2024 for example [https://github.com/ktoddbrown/SoilDRaH/discussions/59](https://github.com/ktoddbrown/SoilDRaH/discussions/59)).
+
 ## ISCN Retrospective
 
 > The initial idea behind the network came from Chris Swanston, Rich Birdsey, and Jen Harden, who recognized a need for better communication and resource- and data-sharing between the many scientific communities interested in soil carbon. What then began as the (U.S.) National Soil Carbon Network in 2009 was later transformed into the International Soil Carbon Network (ISCN) in 2012 with a unanimous vote by the Scientific Steering Group. The mission and goals were preserved for this transition and were expanded in order to gain a global perspective.
