@@ -51,3 +51,9 @@ This material is based in part upon work supported by the National Science Found
 * NSF DEB [\#2307196](https://www.nsf.gov/awardsearch/showAward?AWD_ID=2307196) (2022-2027)
 
 Any opinions, findings, and conclusions or recommendations expressed in this material are those of the author(s) and do not necessarily reflect the views of the National Science Foundation.
+
+# Presentations
+
+*This is a partial list of presentations and posters concerning SoilDRaH.*
+
+* Todd-Brown, Katherine (2025). Soil Data Rescue and Harmonization (Soil DRaH) Update for January 2025 ESIP Meeting. ESIP. Poster. [https://doi.org/10.6084/m9.figshare.28243433.v1](https://doi.org/10.6084/m9.figshare.28243433.v1)
