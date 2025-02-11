@@ -15,3 +15,4 @@
 * Data collections
   - [ISCN4](https://github.com/ktoddbrown/SoilDRaH/wiki/Data-collection-%E2%80%90-ISCN4-database)
   - [DeAD](https://github.com/ktoddbrown/SoilDRaH/wiki/Data-collection-%E2%80%90-Decomposition-Across-Drylands-(DeAD))
+  - [HiCSC](https://github.com/ktoddbrown/SoilDRaH/wiki/Hawaii-SOC)
