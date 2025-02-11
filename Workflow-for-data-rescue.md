@@ -1,9 +1,16 @@
 This workflow provides guidance for moving data out of a pdf manuscript, report, or other non-machine readable format into a machine readable format.
 
 
-Data Rescue | Lead | Do | Measure | Documentation
- -- | -- | -- | -- | --
-Input: [Understand data source](https://github.com/ktoddbrown/SoilDRaH/wiki/Understand-data-source) | Identify, find, and read the paper | Summarize the data in paper and identify relevant components | _Expert Review_: Does the summary reflect the paper? is it shorter then the paper itself? | A folder with: paper pdf and any supplemental information, data files that were provided, BibTex reference for the paper, and human readable summary of data
-Transformation: Transcribe the data |   | Transcribe data from text, tables, and figures | Compare and reconcile data from second transcriber |  
-Output: Review the transcription |   |   |   |  
+Data Rescue | Lead | Do | Measure 
+ -- | -- | -- | -- 
+Input: [Understand data source](https://github.com/ktoddbrown/SoilDRaH/wiki/Understand-data-source) | Identify, find, and read the paper | Summarize the data in paper and identify relevant components | _Expert Review_: Does the summary reflect the paper? is it shorter then the paper itself? 
+Transformation: Transcribe the data |   | Transcribe data from text, tables, and figures | Compare and reconcile data from second transcriber 
+Output: Review the transcription |   |   |   
 
+This process should result in the following documentation:
+
+  - local copy of the data source including a supplementary information and provided data files
+  - BibTex formatted file with reference to the data source(s)
+  - human readable summary of data source with context for data rescue and specific plan of action
+  - two independent data transcription and a third reconciled data transcription
+  - a text file of contributors
