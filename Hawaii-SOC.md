@@ -1,0 +1,24 @@
+The Hawaiʻi Climate Smart Partnership [https://climatesmarthawaii.org/](https://climatesmarthawaii.org/) seeks to accelerate the implementation of climate-smart practices centered on Hawaiʻi-based producers and ancestral practitioners who are supported by advocacy, incentives, technical assistance, and market development.
+As part of this project, we need to build a data base of soil carbon stocks found on different Hawaiian soil types under specific land uses and practices.
+
+Variables of interest for this collection include:
+
+* Location
+  * region (restricted to the Hawaiian Islands)
+  * latitude/longitude and associated datum
+  * observation year
+  * depth of the top and bottom of the layer from surface
+* Soil carbon stock
+  * soil organic carbon fraction (any method)
+  * soil carbon density (any method)
+  * soil bulk density (any method)
+  * soil coarse fraction (any method)
+  * soil inorganic carbon fraction (any method)
+  * soil loss on ignition
+* Soil type
+  * soil taxonomy (Andosol vs Histosol)
+  * high activity vs low activity clay
+  * moisture level (ustic vs udic)
+* Land use or practice
+  * Intensive agri-culuture vs agroforestry vs plantation
+  * Site history
