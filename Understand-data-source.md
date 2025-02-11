@@ -37,7 +37,7 @@ This summary is intended to provide a proposal for the data rescue plan to be re
 > * Figure 6: Half-life of intermediate SOM vs mean annual temperature
 > * Table 7: model sensitivity results
 >
-> **Date Rescue Plan**
+> **Data Rescue Plan**
 >
 > The data rescue plan will focus on location and soil organic carbon estimations.
 > 1) Copy the following methods section by paragraph: Study site and soil carbon
