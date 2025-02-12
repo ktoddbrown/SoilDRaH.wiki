@@ -16,9 +16,9 @@ Variables of interest for this collection include:
   * soil inorganic carbon fraction (any method)
   * soil loss on ignition
 * Soil type
-  * soil taxonomy (Andosol vs Histosol)
-  * high activity vs low activity clay
-  * moisture level (ustic vs udic)
+  * soil taxonomy (suborder)
+  * soil mineralogy (high activity clay, low activity clay, sandy, poorly/noncrystalline)
+  * soil moisture regime (ustic vs udic)
 * Land use or practice
-  * Intensive agri-culuture vs agroforestry vs plantation
-  * Site history
+  * current land use (cropland, unmanaged, plantation, pasture, forest, agroforest, silvopasture, etc.)
+  * site history (intensive pineapple or sugarcane plantation agriculture, intensive ranching)
