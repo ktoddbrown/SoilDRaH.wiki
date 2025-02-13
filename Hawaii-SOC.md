@@ -22,3 +22,5 @@ Variables of interest for this collection include:
 * Land use or practice
   * current land use (cropland, unmanaged, plantation, pasture, forest, agroforest, silvopasture, etc.)
   * site history (intensive pineapple or sugarcane plantation agriculture, intensive ranching)
+
+Specifically we would like to start by redo-ing the data rescue for the OSF-Hawaii Soil Carbon database [https://osf.io/hmtv6/](https://osf.io/hmtv6/).
