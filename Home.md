@@ -1,13 +1,15 @@
 # Purpose
 
 The purpose of the SoilDRaH (Soil Data Rescue and Harmonization) project is to develop a community supported collection of R scripts to read, annotate, and integrate (harmonize or aggregate) data from different publicly available sources.
+The purpose of this wiki is to provide reference and training material to support engagement with contributing to and using the repository.
 
 This work is being lead by the Todd-Brown Lab out of the University of Florida.
 We hold regular development calls every other week (agendas and notes in the [Discussion](https://github.com/ktoddbrown/SoilDRaH/discussions)).
 
-## Wiki
 
-The purpose of this wiki is to provide reference and training material to support engagement with contributing to and using the repository.
+# 2025 priorities
+
+For 2025 we want to focus on ongoing development of documentation and developing an outreach strategy to increase involvement in SoilDRaH. Specifically in the documentation we want to focus on simplifying the data harmonization workflow, drafting the data rescue workflow, and revising the primary README to provide better introduction to tooling used in this project (GitHub and R). Developing outreach strategies should focus on both socializing how we collaborate as well as involvement of data providers and reanalysis.
 
 # History
 
