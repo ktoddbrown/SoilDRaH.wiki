@@ -2,3 +2,4 @@ Name             | Github (optional) | Affiliation (optional)| [17 Feb](https://
 -----------------|-------------------|-----------------------|-------|
 **Total count*   |                   |                       |       |
 Kathe Todd-Brown | @ktoddbrown       | Univ. of Florida      | Here  |
+Vaasuki Marupaka | @vaasukimarupaka  | Univ. of Florida      | Here  |
