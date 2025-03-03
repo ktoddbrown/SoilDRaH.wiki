@@ -1,3 +1,5 @@
+*Currently transitioning to https://github.com/ktoddbrown/SoilDRaH/wiki/Workflow-for-data-rescue and https://github.com/ktoddbrown/SoilDRaH/wiki/Workflow-for-data-harmonization*
+
 |  | Lead  | Do |  Measure  |
 |--|-------|----|-----------|
 | _**Input**_ | | | |
