@@ -9,7 +9,7 @@ This stage must maintain provenance of the data including links to the original 
 Data Rescue | Lead | Do | Measure 
  -- | -- | -- | -- 
 Input: [Understand data source](https://github.com/ktoddbrown/SoilDRaH/wiki/Understand-data-source) | Identify, find, and read the paper | Summarize the data in paper and identify relevant components | _Expert Review_: Does the summary reflect the paper? is it shorter then the paper itself? 
-Transformation: Transcribe the data | Prep the spreadsheets and any figure capture software | Transcribe data from text, tables, and figures | Compare and reconcile data from second transcriber 
+Transformation: [Transcribe the data](https://github.com/ktoddbrown/SoilDRaH/wiki/Transcribing-data) | Prep the spreadsheets and any figure capture software | Transcribe data from text, tables, and figures | Compare and reconcile data from second transcriber 
 Output: Review the transcription | Prep full documentation package for final review | _Expert Review_: Check data capture and documentation.  | Archive data package
 
 This process should result in the following documentation:
