@@ -10,15 +10,18 @@ Data Rescue | Lead | Do | Measure
  -- | -- | -- | -- 
 Input: [Understand data source](https://github.com/ktoddbrown/SoilDRaH/wiki/Understand-data-source) | Identify, find, and read the paper | Summarize the data in paper and identify relevant components | _Expert Review_: Does the summary reflect the paper? is it shorter then the paper itself? 
 Transformation: [Transcribe the data](https://github.com/ktoddbrown/SoilDRaH/wiki/Transcribing-data) | Prep the spreadsheets and any figure capture software | Transcribe data from text, tables, and figures | Compare and reconcile data from second transcriber 
-Output: Review the transcription | Prep full documentation package for final review | _Expert Review_: Check data capture and documentation.  | Archive data package
+Output: Push rescue to github  | Prep transcription package | Pull request to incorporate the data rescue into the repository  | _Expert Review_: Does the pull request have the documentation identified below? Does the ReadMe render?
 
 This process should result in the following documentation:
 
-  - local copy of the data source including a supplementary information and provided data files. **Do not archive source information to avoid license and copy right issues.**
-  - BibTex formatted file with reference to the data source(s)
-  - human readable summary of data source with context for data rescue and specific plan of action
-  - two independent data transcription and a third reconciled data transcription. Data transcriptions may include:
+  - A ReadMe file with (qmd or Rmd)
+    * human readable summary of data source with context for data rescue 
+    * specific plan for fit-for-purpose data rescue
+    * all contributors identified in the metadata
+  -  A data transcription(s) that have been reconciled from two independent data transcriptions. Data transcriptions may include:
     * transcriptions of tables with fit for purpose information
     * x-y extracted data points from figures
     * transcription of methods section with paired BibTex formatted reference
-  - a text file of contributors with identifying information and role
+  - BibTex formatted file with reference to
+    1) the original the data source(s)
+    2) citations from the methods section
