@@ -18,7 +18,7 @@ This process should result in the following documentation:
     * human readable summary of data source with context for data rescue 
     * specific plan for fit-for-purpose data rescue
     * all contributors identified in the metadata
-  -  A data transcription(s) that have been reconciled from two independent data transcriptions. Data transcriptions may include:
+  - A data transcription(s) that have been reconciled from two independent data transcriptions. Data transcriptions may include,
     * transcriptions of tables with fit for purpose information
     * x-y extracted data points from figures
     * transcription of methods section with paired BibTex formatted reference
