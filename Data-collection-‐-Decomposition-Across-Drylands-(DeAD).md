@@ -18,3 +18,5 @@ We anticipate the following information to also be relevant for reanalysis.
 * Microclimate relative humidity
 * Litter bag materials and method including litter bag area and mesh size
 * Treatments including rain out shelters or canopy shading or filters
+* Age of Ecosystem
+* Land management/use or disturbances
