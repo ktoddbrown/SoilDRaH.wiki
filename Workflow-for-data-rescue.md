@@ -10,7 +10,7 @@ Data Rescue | Lead | Do | Measure
  -- | -- | -- | -- 
 Input: [Understand data source](https://github.com/ktoddbrown/SoilDRaH/wiki/Understand-data-source) | Identify, find, and read the paper | Summarize the data in paper and identify relevant components | _Expert Review_: Does the summary reflect the paper? is it shorter then the paper itself? 
 Transformation: [Transcribe the data](https://github.com/ktoddbrown/SoilDRaH/wiki/Transcribing-data) | Prep the spreadsheets and any figure capture software | Transcribe data from text, tables, and figures | Compare and reconcile data from second transcriber 
-Output: Push rescue to github  | Prep transcription package | Pull request to incorporate the data rescue into the repository  | _Expert Review_: Does the pull request have the documentation identified below? Does the ReadMe render?
+Output: [Push rescue to github](https://github.com/ktoddbrown/SoilDRaH/wiki/Review-transcript)  | Prep transcription package | Pull request to incorporate the data rescue into the repository  | _Expert Review_: Does the pull request have the documentation identified below? Does the ReadMe render?
 
 This process should result in the following documentation:
 
