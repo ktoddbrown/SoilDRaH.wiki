@@ -1,7 +1,7 @@
 * [Workflow for data rescue](https://github.com/ktoddbrown/SoilDRaH/wiki/Workflow-for-data-rescue)
   - [Understand data source](https://github.com/ktoddbrown/SoilDRaH/wiki/Understand-data-source)
   - [Transcribe data](https://github.com/ktoddbrown/SoilDRaH/wiki/Transcribing-data)
-  - Review transcription
+  - [Review transcription](https://github.com/ktoddbrown/SoilDRaH/wiki/Review-transcript)
 * [Workflow for new data additions](https://github.com/ktoddbrown/SoilDRaH/wiki/Workflow-for-new-data-addition)
   - Find data
   - [Open ticket](https://github.com/ktoddbrown/SoilDRaH/wiki/Open-Ticket)
