@@ -6,14 +6,5 @@
 * Data collections
   - [ISCN4](https://github.com/ktoddbrown/SoilDRaH/wiki/Data-collection-%E2%80%90-ISCN4-database)
     * [Workflow for new data additions](https://github.com/ktoddbrown/SoilDRaH/wiki/Workflow-for-new-data-addition)
-      - Find data
-      - [Open ticket](https://github.com/ktoddbrown/SoilDRaH/wiki/Open-Ticket)
-      - [Evaluation](https://github.com/ktoddbrown/SoilDRaH/wiki/Evaluation)
-      - [Annotations](https://github.com/ktoddbrown/SoilDRaH/wiki/Annotations)
-      - [Read scripts](https://github.com/ktoddbrown/SoilDRaH/wiki/Read-scripts)
-      - [Integration](https://github.com/ktoddbrown/SoilDRaH/wiki/Integration)
-      - QA/QC
-      - Merge to main
-      - Publish
   - [DeAD](https://github.com/ktoddbrown/SoilDRaH/wiki/Data-collection-%E2%80%90-Decomposition-Across-Drylands-(DeAD))
   - [HiCSC](https://github.com/ktoddbrown/SoilDRaH/wiki/Hawaii-SOC)
