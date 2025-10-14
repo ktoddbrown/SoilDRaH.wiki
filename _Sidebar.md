@@ -3,6 +3,7 @@
   - [Transcribe data](https://github.com/ktoddbrown/SoilDRaH/wiki/Transcribing-data)
   - [Review transcription](https://github.com/ktoddbrown/SoilDRaH/wiki/Review-transcript)
 * [Workflow for data harmonization](https://github.com/ktoddbrown/SoilDRaH/wiki/Workflow-for-data-harmonization-v2025%E2%80%9010)
+  - [ID data variables](https://github.com/ktoddbrown/SoilDRaH/wiki/Data-harmonization-%E2%80%90-Input)
 * Data collections
   - [ISCN4](https://github.com/ktoddbrown/SoilDRaH/wiki/Data-collection-%E2%80%90-ISCN4-database)
     * [Workflow for new data additions](https://github.com/ktoddbrown/SoilDRaH/wiki/Workflow-for-new-data-addition)
